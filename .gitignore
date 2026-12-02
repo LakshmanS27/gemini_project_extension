@@ -1,0 +1,43 @@
+# Local agent configuration and credentials
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated extension packages and personal mapping backups
+/gemini-project-folders-*.zip
+*.crx
+/gemini-project-folders.json
+/backups/
+/dist/
+
+# Optional browser-test dependencies, profiles, and output
+node_modules/
+/.playwright/
+/playwright-report/
+/test-results/
+/browser-profiles/
+/coverage/
+*.log
+
+# Local Python scaffold unrelated to the extension
+/main.py
+/pyproject.toml
+/.python-version
+/uv.lock
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editor and operating-system files
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

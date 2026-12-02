@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gemini Project Folders</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="../utils/helpers.js"></script>
+  <script defer src="../content/project-manager.js"></script>
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <header>
+    <img src="../../icons/icon48.png" alt="" width="40" height="40">
+    <div><h1>Project folders</h1><p>Google Gemini</p></div>
+    <a class="launch" href="https://gemini.google.com/app" target="_blank" rel="noopener" aria-label="Open Gemini" title="Open Gemini">↗</a>
+  </header>
+  <main>
+    <section aria-labelledby="library">
+      <div class="line"><h2 id="library">Your library</h2><span id="mode">Loading…</span></div>
+      <p id="counts" aria-live="polite"></p>
+      <form id="create">
+        <label for="name">New project</label>
+        <div class="line"><input id="name" placeholder="Project name" required maxlength="80" autocomplete="off"><button class="primary" disabled>Create</button></div>
+      </form>
+    </section>
+    <section aria-labelledby="backups">
+      <h2 id="backups">Backup &amp; restore</h2>
+      <p>Save or restore your folders and chat assignments.</p>
+      <div class="line"><button id="export" disabled>Export JSON</button><button id="import" disabled>Import JSON</button></div>
+      <input type="file" accept=".json,application/json" id="file" hidden>
+      <div id="review" hidden>
+        <p id="question"></p>
+        <div class="line"><button id="cancel">Cancel</button><button class="primary" id="replace">Replace library</button></div>
+      </div>
+    </section>
+    <section aria-label="Sidebar settings"><label class="setting"><input id="show-counts" type="checkbox" checked>Show chat counts in the sidebar</label></section>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
